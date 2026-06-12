@@ -1,0 +1,1 @@
+python trading_bot.py --symbol BTCUSDT --side SELL --type LIMIT --quantity 0.002 --price 95000

@@ -1,0 +1,1 @@
+python trading_bot.py --symbol BTCUSDT --side BUY --type MARKET --quantity 0.002

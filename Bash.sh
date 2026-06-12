@@ -1,0 +1,2 @@
+export BINANCE_TESTNET_API_KEY="your_api_key_here"
+export BINANCE_TESTNET_API_SECRET="your_api_secret_here"
